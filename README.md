@@ -5,6 +5,11 @@ Docker images for use in analysis on the AllOfUs Researcher Workbench
 
 This repository is comprised of multiple subdirectories, each containing a Dockerfile, plus a helper script (docker.sh) that can be used to build and (optionally) push the docker images.
 
+## Available Docker images
+
+- `genesis`: Docker image with the GENESIS and SPAtest R packages for genetic association testing
+- `ld_pruning`: Docker image with the igraph R package installed to use for pruning variants
+
 ## Building Docker Images
 
 The `docker.sh` script is used to build and (optionally) push docker images.
